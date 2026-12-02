@@ -41,6 +41,7 @@ input {
   @include themify {
     background: themed('bg-dark-2');
     color: themed('text');
+    border: 1px solid themed('bg-dark-3');
   }
   &.invalid {
     outline: 2px solid $red;
