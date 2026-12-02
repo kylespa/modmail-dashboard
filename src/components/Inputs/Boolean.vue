@@ -1,6 +1,6 @@
 <template>
-  <div class="toggle global-trans-ignore rounded-full inline-block w-16 h-8" :class="{ on: value }" @click="change">
-    <div class="toggleSwitch global-trans-ignore h-8 w-8 rounded-full" :class="{ 'ml-8': value }"></div>
+  <div class="toggle global-trans-ignore rounded-full inline-block w-12 h-6" :class="{ on: value }" @click="change">
+    <div class="toggleSwitch global-trans-ignore h-6 w-6 rounded-full" :class="{ 'ml-6': value }"></div>
   </div>
 </template>
 
@@ -44,7 +44,7 @@ export default {
     }
   }
   @include themify {
-    border: 4px solid themed('bg-dark-2');
+    border: 3px solid themed('bg-dark-2');
   }
   background: #fff;
   transition: .3s margin-left ease-in-out, .3s border-color ease-in-out;
